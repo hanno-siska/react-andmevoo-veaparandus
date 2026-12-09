@@ -49,6 +49,13 @@ File: App.jsx
 File: App.jsx
 ```
 
+### 3.1. Ainult Lemmikute nagemine
+```
+File: IWillThrowMyselfOffTheNearestCliff.jsx
+CourseList kaota ara default.
+
+```
+
 ### 4. Rakenduse struktuur
 
 - Uuri üle rakenduse failide ning komponentide struktuur.
