@@ -22,16 +22,32 @@ Uuri kõigepealt rakenduse failistruktuuri ja komponentide omavahelisi seoseid. 
 - Kursusekaart peab kuvama kursuse nimetuse, kategooria, kestuse ja taseme.
 - Leia, miks osa kursuse andmeid ei ilmu õigesti.
 
+```
+Muutsin: CourseName={course.title} => name={course.title}
+File: CourseList.jsx
+```
+
 ### 2. Filtreerimine
 
 - Otsinguväli peab filtreerima kursusi nime järgi.
 - Kategooria valimine peab filtreerima kursusi kategooria järgi.
 - Otsing ja kategooriafilter peavad töötama samaaegselt.
 
+```
+onChange={event => setCategory(event.target.value)} /> => 
+onChange={event => setSearch(event.target.value)} />
+File: App.jsx
+```
+
 ### 3. Lemmikud
 
 - Päises kuvatav lemmikute arv peab vastama kursusekaartidel valitud lemmikutele.
 - Kursusekaardil lemmikuks märkimine ja eemaldamine peab muutma sama ühist lemmikute nimekirja.
+
+```
+</FavoritesProvider>, ei wrappinud koike, mida oli vaja.
+File: App.jsx
+```
 
 ### 4. Rakenduse struktuur
 

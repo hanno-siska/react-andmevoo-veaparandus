@@ -16,7 +16,8 @@ export default function App() {
   });
 
   return <div className="app">
-    <FavoritesProvider><Header /></FavoritesProvider>
+    <FavoritesProvider>
+    <Header />
     <main className="main">
       <section className="intro">
         <p className="eyebrow">ÕPIKESKUSE KOOLITUSED</p>
@@ -25,7 +26,7 @@ export default function App() {
       </section>
       <section className="controls">
         <input type="search" placeholder="Otsi kursuse nime järgi..." value={search}
-          onChange={event => setCategory(event.target.value)} />
+          onChange={event => setSearch(event.target.value)} />
         <select value={category} onChange={event => setCategory(event.target.value)}>
           <option>Kõik</option><option>Programmeerimine</option><option>Andmeanalüüs</option><option>Veebiarendus</option>
         </select>
@@ -37,5 +38,6 @@ export default function App() {
       <CourseList courses={showFavorites ? visibleCourses.filter(course => false) : visibleCourses} />
     </main>
     <footer className="footer">ÕPIKESKUS · Koolituste kataloogi õppematerjal</footer>
+    </FavoritesProvider>
   </div>;
 }
